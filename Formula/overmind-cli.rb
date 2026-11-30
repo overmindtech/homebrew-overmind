@@ -1,8 +1,8 @@
 class OvermindCli < Formula
   desc "CLI to interact with the Overmind API"
   homepage "https://overmind.tech/"
-  url "https://github.com/overmindtech/cli/archive/refs/tags/v1.19.8.tar.gz"
-  sha256 "d2bd962f6dfe19a74bf70f114034c22f2fa4338e34c48bd2c909a11d514235ff"
+  url "https://github.com/overmindtech/cli/archive/refs/tags/v1.19.9.tar.gz"
+  sha256 "96880e37900a8323603732cac744106f8565dd642c2e1fb25adfb52b97853c49"
   license "Apache-2.0"
 
   bottle do
