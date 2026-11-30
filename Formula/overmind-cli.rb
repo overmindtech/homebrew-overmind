@@ -7,8 +7,9 @@ class OvermindCli < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/overmindtech/overmind"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "db646f549b32837bd1db9ccfd13867cdc0d87d220fe923f3693840affa52ebe1"
-    sha256 cellar: :any,                 x86_64_linux:  "ec5b3267bc2d1ab193b73b6963219990b15987192f1a82483b5f8ad6d9ccc874"
+    manifest_sha256 "930cb3ac18ab74a041a753e8219d26b9316459085798f0c638cd1b613367e2f2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "afc097ffb616833bfff73dffeb31b0a1f210986357dce854252d35af240ed4cf"
+    sha256 cellar: :any,                 x86_64_linux:  "f86778b77f8d99cb3f893ade1fed058fa77619ddb37d7cd84ab816d1c6f507ef"
   end
 
   depends_on "go" => :build
